@@ -1,12 +1,12 @@
 # Model zmienności (H19): raport walidacji
 
-Przeliczono: 2026-12-05T12:46:57+00:00. Dane: 1965-04-13 – 2026-11-29, 72 instrumentów, 372208 wierszy. Horyzont 5 sesji, strata QLIKE (niższa = lepsza).
+Przeliczono: 2026-12-12T19:06:59+00:00. Dane: 1965-04-13 – 2026-12-06, 72 instrumentów, 372568 wierszy. Horyzont 5 sesji, strata QLIKE (niższa = lepsza).
 
 ## Wynik: PRZESZEDŁ
 
 | Okres | HAR | 20 sesji | EWMA | zysk wobec lepszego wzorca | p | pokrycie 80% |
 |---|---|---|---|---|---|---|
-| test | 0.4838 | 0.6419 | 0.5421 | +10.8% | 0.000 | 80.9% |
+| test | 0.4839 | 0.6417 | 0.5425 | +10.8% | 0.000 | 80.9% |
 | WF 2010-01-01–2012-12-31 | 0.4709 | 0.5917 | 0.5073 | +7.2% | 0.000 | 82.3% |
 | WF 2013-01-01–2015-12-31 | 0.4954 | 0.6189 | 0.5257 | +5.8% | 0.000 | 80.5% |
 | WF 2016-01-04–2018-12-31 | 0.4895 | 0.6411 | 0.5341 | +8.4% | 0.000 | 81.1% |
